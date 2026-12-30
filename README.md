@@ -1,3 +1,5 @@
+![Pixel Art](./pixels.gif)
+
 ## Hi there 👋
 
 <!--
